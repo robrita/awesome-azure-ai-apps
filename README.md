@@ -34,6 +34,7 @@ Welcome to the "Awesome Azure AI Apps" repository! This is a collection of apps 
 - [GraphRAG Accelerator](https://github.com/Azure-Samples/graphrag-accelerator) - builds on top of the graphrag python package and exposes API endpoints hosted on Azure, which can be used to trigger indexing pipelines and enable querying of the graphrag knowledge graph.
 - [Virtual Assistant - GPT Smart Search Engine](https://github.com/MSUSAzureAccelerators/Azure-Cognitive-Search-Azure-OpenAI-Accelerator) - Azure AI Search + Azure OpenAI + Bot Framework + Langchain + Azure SQL + CosmosDB + Bing Search API + Document Intelligence SDK.
 - [Tiger Analytics - Azure OpenAI Hackathon](https://github.com/tiger-openai-hackathon/hacks) - contains information (data, instructions for the workshop, and reference material) related to Setting RAG solutioning using Azure AI services conducted by Microsoft and Tiger Analytics.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## References
 
